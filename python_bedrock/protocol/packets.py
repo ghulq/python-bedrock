@@ -1,6 +1,7 @@
 """Bedrock protocol packet definitions."""
 from dataclasses import dataclass
 from enum import IntEnum
+import json
 from typing import Any, Dict, List, Optional, Union, ClassVar
 from .types import (
     Boolean, Byte, UnsignedByte, Short, UnsignedShort,

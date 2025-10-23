@@ -1,0 +1,6 @@
+.pytest_cache/
+__pycache__/
+bedrock-protocol-master/
+*.pyc
+dist/
+build/
